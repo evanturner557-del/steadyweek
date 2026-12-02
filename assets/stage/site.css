@@ -1,0 +1,13 @@
+
+/* Steadyweek accent: Apple-blue CTA on black and light stages */
+.sw-window{max-width:var(--max-wide)}
+
+.eyebrow-hero{font-size:clamp(17px,1.5vw,21px);font-weight:600;color:var(--mute-on-dark);margin-bottom:10px}
+.hero.on-white .eyebrow-hero{color:var(--mute)}
+.steps-3{grid-template-columns:repeat(3,1fr);max-width:var(--max)}
+@media (max-width:734px){.steps-3{grid-template-columns:1fr}}
+.fig-flush{margin-bottom:0;margin-inline:auto}
+.label-wide{max-width:var(--max-wide);margin:32px auto 0;justify-content:center}
+.phone-sm{width:min(300px,76vw)}
+.st-foot .legal-line a{display:inline;min-height:0;min-width:0;margin:0}
+.label a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;color:inherit}
